@@ -1,4 +1,4 @@
-#!/Users/joneshong/.local/bin/python3
+#!/usr/bin/env python3
 """Layer 1: intent_guard unit test edge-case補強
 
 Covers gaps in the 10-case self-test:
@@ -56,7 +56,9 @@ check(
 )
 check(
     "Multi-keyword: ultrawork not informational in that same text",
-    is_informational_context("what is ralph? ultrawork start deep research", "ultrawork"),
+    is_informational_context(
+        "what is ralph? ultrawork start deep research", "ultrawork"
+    ),
     False,
 )
 

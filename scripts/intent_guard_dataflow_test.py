@@ -1,4 +1,4 @@
-#!/Users/joneshong/.local/bin/python3
+#!/usr/bin/env python3
 """Layer 2: intent_guard dataflow test
 
 Tests multi-function integration scenarios:
